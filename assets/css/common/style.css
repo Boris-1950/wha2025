@@ -1,0 +1,14 @@
+#happiness-line input {
+    width: 45px;
+    padding: 4px 6px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color:#F59262;
+    pointer-events: auto !important;
+    user-select: auto !important;
+}
+#happiness-line button {
+    padding: 4px 12px;
+    font-size: 18px;
+}

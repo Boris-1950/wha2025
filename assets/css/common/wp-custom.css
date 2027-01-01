@@ -1,0 +1,83 @@
+/* Выровнять формулы слева */
+.elementor-widget-container p,
+.elementor-widget-container div {
+    text-align: left !important;
+}
+
+.elementor-widget-container .mathjax-block,
+.elementor-widget-container .katex-display,
+.elementor-widget-container .latex-block,
+.elementor-widget-container .math-block {
+    text-align: left !important;
+    margin-left: 0 !important;
+}
+
+/* Отступы для текста и заголовков */
+.elementor p {
+    margin-bottom: 14px;
+}
+
+.elementor h2,
+.elementor h3,
+.elementor h4 {
+    margin-bottom: 14px;
+}
+
+/* Уменьшаем высоту кликабельной зоны пункта меню */
+.main-header-menu > li > a {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1.0 !important;
+    display: flex !important;
+    align-items: center !important;
+    height: 32px !important;
+}
+
+/* Поднимаем подменю вверх */
+.main-header-menu .sub-menu {
+    margin-top: -5px !important;
+}
+
+/* Уменьшаем внутренние отступы пунктов подменю */
+.main-header-menu .sub-menu li a {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    line-height: 1.2 !important;
+}
+
+/* Прозрачная шапка только для страниц второго уровня и ниже */
+body.page[class*="parent-pageid"] .site-header,
+body.page[class*="parent-pageid"] .main-header-bar {
+    background-color: transparent !important;
+    min-height: 100px !important;
+}
+
+/* Отступ сверху для меню */
+body.page[class*="parent-pageid"] .main-header-bar {
+    padding-top: 0 !important;
+}
+
+/* Страницы первого уровня — шапка как в Astra */
+body.page.page-parent .site-header,
+body.page.page-parent .main-header-bar {
+    background-color: transparent !important;
+    min-height: auto !important;
+}
+
+/* Убираем белый фон контейнера Astra на страницах второго уровня */
+body.page[class*="parent-pageid"] .site-content,
+body.page[class*="parent-pageid"] .ast-container,
+body.page[class*="parent-pageid"] .ast-separate-container {
+    background-color: transparent !important;
+}
+
+/* Отключаем принудительный text-transform */
+body {
+    text-transform: none !important;
+}
+blockquote {
+    margin: 2px 0;
+    padding: 2px 4px;
+    font-size: 12px;
+    line-height: 1.0;
+}
